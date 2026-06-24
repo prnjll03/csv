@@ -1,0 +1,401 @@
+branch_id,branch_name,city,state,country,region,branch_type,manager_name,opened_date
+BR-001,NovaPay Sharjah Branch 1,Rio de Janeiro,,IN,CENTRAL,PHYSICAL,Anna Nguyen,2024-05-13
+BR-002,NovaPay Abu Dhabi Branch 2,Toulouse,,GB,SOUTH,VIRTUAL,Richard Rodriguez,2017-03-29
+BR-003,NovaPay Singapore Branch 3,Ottawa,,US,EAST,VIRTUAL,Jessica Miller,2023-02-20
+BR-004,NovaPay Toulouse Branch 4,Stockholm,,US,NORTH,PHYSICAL,Marie Garcia,2020-06-09
+BR-005,NovaPay Brisbane Branch 5,Melbourne,,US,WEST,PHYSICAL,William Silva,2021-12-20
+BR-006,NovaPay Gothenburg Branch 6,Osaka,,GB,NORTH,PHYSICAL,Sakura Davis,2020-05-20
+BR-007,NovaPay Paris Branch 7,Rotterdam,,US,SOUTH,PHYSICAL,Mary Thompson,2015-10-08
+BR-008,NovaPay Los Angeles Branch 8,The Hague,,BR,WEST,PHYSICAL,Linda Garcia,2019-05-17
+BR-009,NovaPay Vancouver Branch 9,Mumbai,,CH,SOUTH,VIRTUAL,Anna Jones,2019-12-04
+BR-010,NovaPay Amsterdam Branch 10,Malmo,,US,WEST,PARTNER,Deepa Dubois,2023-12-29
+BR-011,NovaPay Basel Branch 11,Vancouver,,NL,EAST,PHYSICAL,Wei Schmidt,2021-10-20
+BR-012,NovaPay Denver Branch 12,Calgary,,US,WEST,PHYSICAL,Yuki Petrov,2020-08-18
+BR-013,NovaPay Berlin Branch 13,Marseille,,US,NORTH,PHYSICAL,Mary Miller,2021-01-08
+BR-014,NovaPay Sharjah Branch 14,Vancouver,,AU,NORTH,VIRTUAL,Thomas Lee,2024-03-01
+BR-015,NovaPay Brasilia Branch 15,Malmo,,GB,NORTH,PHYSICAL,Yuki Jones,2024-08-23
+BR-016,NovaPay New York Branch 16,Bangalore,,US,CENTRAL,PHYSICAL,,2016-01-02
+BR-017,NovaPay Montreal Branch 17,Austin,,GB,EAST,PHYSICAL,Sarah Kumar,2017-04-22
+BR-018,NovaPay Cologne Branch 18,Rotterdam,,US,CENTRAL,VIRTUAL,Sofia Garcia,2023-01-21
+BR-019,NovaPay Basel Branch 19,San Francisco,,DE,CENTRAL,PHYSICAL,Anna Khan,2023-03-27
+BR-020,NovaPay Cape Town Branch 20,Singapore,,ZA,SOUTH,PHYSICAL,Fatima Khan,2016-12-19
+BR-021,NovaPay Pune Branch 21,Malmo,,US,SOUTH,PHYSICAL,Charles Miller,2018-02-01
+BR-022,NovaPay Brasilia Branch 22,Abu Dhabi,,US,WEST,PHYSICAL,Ahmed Singh,2015-10-15
+BR-023,NovaPay Geneva Branch 23,Cologne,,US,SOUTH,PHYSICAL,Li Thompson,2015-03-19
+BR-024,NovaPay Geneva Branch 24,Lyon,,GB,WEST,VIRTUAL,Olga Martinez,2015-01-18
+BR-025,NovaPay Calgary Branch 25,Sydney,,US,CENTRAL,VIRTUAL,Richard Rodriguez,2024-07-16
+BR-026,NovaPay Sharjah Branch 26,Singapore,,US,WEST,VIRTUAL,Amit Wang,2019-01-17
+BR-027,NovaPay Johannesburg Branch 27,Durban,,JP,SOUTH,PHYSICAL,Olga Schmidt,2023-02-13
+BR-028,NovaPay Nice Branch 28,Bristol,,GB,CENTRAL,PARTNER,Ahmed Nguyen,2021-07-13
+BR-029,NovaPay Gothenburg Branch 29,Chicago,,US,CENTRAL,PARTNER,Ivan Johnson,2023-08-31
+BR-030,NovaPay New York Branch 30,Leeds,,US,CENTRAL,PHYSICAL,Karen Anderson,2019-12-30
+BR-031,NovaPay Calgary Branch 31,Amsterdam,,US,WEST,PHYSICAL,Elizabeth Smith,2023-11-01
+BR-032,NovaPay Stockholm Branch 32,Sydney,,IN,WEST,PHYSICAL,Sofia Martin,2018-05-31
+BR-033,NovaPay Chennai Branch 33,Cologne,,IN,EAST,PARTNER,John Santos,2019-10-17
+BR-034,NovaPay Hamburg Branch 34,Toronto,,SE,CENTRAL,PHYSICAL,Aisha Chen,2023-03-03
+BR-035,NovaPay Sydney Branch 35,Geneva,,US,EAST,PHYSICAL,David Mueller,2017-03-15
+BR-036,NovaPay Ahmedabad Branch 36,Singapore,,US,EAST,VIRTUAL,Charles Suzuki,2024-09-27
+BR-037,NovaPay Amsterdam Branch 37,New York,,US,SOUTH,VIRTUAL,Li Ali,2017-07-19
+BR-038,NovaPay Stockholm Branch 38,Nice,,AU,WEST,PHYSICAL,Amit Khan,2015-09-01
+BR-039,NovaPay Dubai Branch 39,Cape Town,,CA,WEST,VIRTUAL,,2015-06-20
+BR-040,NovaPay Ahmedabad Branch 40,Geneva,,US,EAST,VIRTUAL,Yuki Dubois,2022-04-11
+BR-041,NovaPay Lyon Branch 41,Geneva,,IN,EAST,PARTNER,,2024-01-06
+BR-042,NovaPay Dubai Branch 42,Nice,,GB,EAST,PHYSICAL,,2023-12-29
+BR-043,NovaPay Singapore Branch 43,Singapore,,IN,WEST,PHYSICAL,,2018-06-02
+BR-044,NovaPay Zurich Branch 44,Zurich,,IN,CENTRAL,PHYSICAL,John Smith,2024-02-03
+BR-045,NovaPay Cologne Branch 45,Brasilia,,US,WEST,VIRTUAL,Linda Singh,2021-05-25
+BR-046,NovaPay Tokyo Branch 46,Perth,,ZA,WEST,PHYSICAL,Susan Singh,2019-01-14
+BR-047,NovaPay Bangalore Branch 47,Denver,,JP,WEST,PHYSICAL,Jennifer Sharma,2023-02-01
+BR-048,NovaPay Dubai Branch 48,Singapore,,US,SOUTH,PHYSICAL,Pierre Nguyen,2021-12-24
+BR-049,NovaPay Abu Dhabi Branch 49,Brisbane,,US,EAST,PHYSICAL,Olga Davis,2020-08-16
+BR-050,NovaPay Zurich Branch 50,Melbourne,,GB,NORTH,VIRTUAL,Linda Wang,2023-04-15
+BR-051,NovaPay Sao Paulo Branch 51,Lyon,,IN,WEST,VIRTUAL,Charles Martinez,2018-05-23
+BR-052,NovaPay Durban Branch 52,Manchester,,US,WEST,PHYSICAL,Luis Chen,2018-04-19
+BR-053,NovaPay Geneva Branch 53,Rio de Janeiro,,IN,NORTH,VIRTUAL,Jennifer Jones,2018-06-24
+BR-054,NovaPay Toronto Branch 54,Mumbai,,US,CENTRAL,VIRTUAL,Barbara Suzuki,2023-11-02
+BR-055,NovaPay Zurich Branch 55,Liverpool,,US,CENTRAL,PHYSICAL,Aisha Khan,2021-01-19
+BR-056,NovaPay Los Angeles Branch 56,Ahmedabad,,US,CENTRAL,PARTNER,Sarah Singh,2020-09-07
+BR-057,NovaPay Salvador Branch 57,Basel,,US,SOUTH,PHYSICAL,Mary Silva,2016-04-10
+BR-058,NovaPay Marseille Branch 58,Johannesburg,,GB,SOUTH,PHYSICAL,Amit Jones,2018-11-22
+BR-059,NovaPay Stockholm Branch 59,Malmo,,IN,EAST,PHYSICAL,Jennifer Johnson,2020-01-16
+BR-060,NovaPay Berlin Branch 60,Durban,,US,CENTRAL,VIRTUAL,John Johnson,2015-02-09
+BR-061,NovaPay Basel Branch 61,Munich,,US,EAST,PHYSICAL,Thomas Garcia,2023-09-05
+BR-062,NovaPay San Francisco Branch 62,Brisbane,,US,EAST,VIRTUAL,Sakura Petrov,2020-11-13
+BR-063,NovaPay Malmo Branch 63,Toronto,,IN,NORTH,PHYSICAL,,2020-07-15
+BR-064,NovaPay Pune Branch 64,Singapore,,US,NORTH,PHYSICAL,Ahmed Martinez,2020-08-30
+BR-065,NovaPay Osaka Branch 65,Johannesburg,,GB,NORTH,VIRTUAL,Thomas Garcia,2023-05-20
+BR-066,NovaPay Zurich Branch 66,The Hague,,US,WEST,VIRTUAL,Susan Brown,2024-08-16
+BR-067,NovaPay Tokyo Branch 67,Sao Paulo,,IN,WEST,PARTNER,Omar Smith,2016-10-18
+BR-068,NovaPay Leeds Branch 68,Berlin,,US,SOUTH,PARTNER,Robert Ali,2021-03-21
+BR-069,NovaPay Singapore Branch 69,Gothenburg,,IN,EAST,PHYSICAL,Jessica Sharma,2019-01-20
+BR-070,NovaPay Salvador Branch 70,Abu Dhabi,,GB,NORTH,PHYSICAL,Aisha Martinez,2020-11-25
+BR-071,NovaPay Zurich Branch 71,Calgary,,US,SOUTH,VIRTUAL,Omar Tanaka,2018-09-01
+BR-072,NovaPay Perth Branch 72,Rio de Janeiro,,JP,WEST,PHYSICAL,Susan Williams,2024-07-14
+BR-073,NovaPay Berlin Branch 73,Singapore,,DE,NORTH,PARTNER,,2015-01-27
+BR-074,NovaPay Liverpool Branch 74,Malmo,,GB,SOUTH,PHYSICAL,Li Garcia,2019-07-25
+BR-075,NovaPay Denver Branch 75,Birmingham,,US,WEST,PARTNER,Barbara Smith,2019-05-20
+BR-076,NovaPay Geneva Branch 76,Birmingham,,SG,EAST,PHYSICAL,Deepa Singh,2020-07-13
+BR-077,NovaPay Yokohama Branch 77,Paris,,US,SOUTH,PHYSICAL,,2021-10-19
+BR-078,NovaPay Cape Town Branch 78,Austin,,GB,WEST,VIRTUAL,Richard Miller,2017-03-09
+BR-079,NovaPay Vancouver Branch 79,Paris,,US,CENTRAL,PHYSICAL,Aisha Petrov,2016-06-23
+BR-080,NovaPay Marseille Branch 80,Osaka,,US,WEST,PARTNER,Luis Martin,2015-03-03
+BR-081,NovaPay Singapore Branch 81,Austin,,FR,WEST,PHYSICAL,Richard Nguyen,2024-11-27
+BR-082,NovaPay Yokohama Branch 82,Lyon,,US,NORTH,VIRTUAL,,2021-12-14
+BR-083,NovaPay Kolkata Branch 83,Yokohama,,US,CENTRAL,VIRTUAL,Anna Petrov,2023-11-23
+BR-084,NovaPay Nice Branch 84,Yokohama,,US,CENTRAL,VIRTUAL,Li Brown,2017-02-17
+BR-085,NovaPay Mumbai Branch 85,Calgary,,IN,WEST,PHYSICAL,Anna Singh,2016-05-16
+BR-086,NovaPay Calgary Branch 86,Sao Paulo,,IN,WEST,PARTNER,,2017-10-03
+BR-087,NovaPay Miami Branch 87,Brasilia,,US,NORTH,PHYSICAL,Sarah Kumar,2016-04-29
+BR-088,NovaPay Nagoya Branch 88,Salvador,,US,WEST,VIRTUAL,Joseph Chen,2015-10-01
+BR-089,NovaPay Nice Branch 89,Ottawa,,GB,WEST,VIRTUAL,Omar Petrov,2019-10-12
+BR-090,NovaPay Amsterdam Branch 90,Chicago,,BR,WEST,PHYSICAL,Marie Petrov,2017-02-06
+BR-091,NovaPay Tokyo Branch 91,Basel,,IN,NORTH,VIRTUAL,Yuki Smith,2024-07-24
+BR-092,NovaPay Montreal Branch 92,Abu Dhabi,,US,SOUTH,PHYSICAL,Elizabeth Ali,2015-02-01
+BR-093,NovaPay Brasilia Branch 93,Geneva,,GB,NORTH,PARTNER,Omar Kim,2023-12-12
+BR-094,NovaPay Leeds Branch 94,Nagoya,,US,NORTH,PARTNER,Susan Miller,2016-05-21
+BR-095,NovaPay Houston Branch 95,Hamburg,,IN,WEST,PHYSICAL,Michael Mueller,2017-07-10
+BR-096,NovaPay Toronto Branch 96,Brisbane,,JP,NORTH,PARTNER,Aisha Tanaka,2016-05-22
+BR-097,NovaPay Dubai Branch 97,Amsterdam,,US,EAST,VIRTUAL,Sakura Rodriguez,2021-06-22
+BR-098,NovaPay Dubai Branch 98,Berlin,,US,CENTRAL,VIRTUAL,Li Silva,2024-06-01
+BR-099,NovaPay Ottawa Branch 99,Singapore,,FR,WEST,PHYSICAL,Olga Davis,2023-09-16
+BR-100,NovaPay Berlin Branch 100,Perth,,US,CENTRAL,PHYSICAL,Pierre Nguyen,2016-06-28
+BR-101,NovaPay Singapore Branch 101,Melbourne,,IN,SOUTH,VIRTUAL,Mary Thompson,2020-05-26
+BR-102,NovaPay Geneva Branch 102,Malmo,,DE,CENTRAL,PHYSICAL,William Sharma,2018-03-22
+BR-103,NovaPay Toulouse Branch 103,Nagoya,,GB,CENTRAL,PHYSICAL,Olga Schmidt,2022-07-01
+BR-104,NovaPay Osaka Branch 104,Sydney,,US,CENTRAL,PHYSICAL,,2019-05-10
+BR-105,NovaPay Singapore Branch 105,Singapore,,US,SOUTH,PARTNER,Pierre Chen,2017-06-28
+BR-106,NovaPay Basel Branch 106,Singapore,,US,CENTRAL,PHYSICAL,Raj Martinez,2023-04-15
+BR-107,NovaPay Chennai Branch 107,Melbourne,,AU,SOUTH,PHYSICAL,Linda Ali,2022-04-07
+BR-108,NovaPay Bristol Branch 108,Calgary,,US,SOUTH,VIRTUAL,Olga Kim,2015-02-20
+BR-109,NovaPay Dubai Branch 109,Johannesburg,,US,NORTH,PHYSICAL,Richard Mueller,2018-08-04
+BR-110,NovaPay Cape Town Branch 110,Tokyo,,JP,EAST,PHYSICAL,Jennifer Dubois,2024-09-28
+BR-111,NovaPay Osaka Branch 111,Pune,,US,NORTH,PARTNER,,2018-10-24
+BR-112,NovaPay Mumbai Branch 112,Singapore,,US,NORTH,VIRTUAL,Ahmed Petrov,2022-10-22
+BR-113,NovaPay Melbourne Branch 113,Singapore,,US,WEST,VIRTUAL,,2016-07-06
+BR-114,NovaPay Zurich Branch 114,Hamburg,,IN,CENTRAL,PARTNER,Hans Rodriguez,2022-06-11
+BR-115,NovaPay Montreal Branch 115,Stockholm,,GB,WEST,PARTNER,Richard Martinez,2021-10-11
+BR-116,NovaPay Cologne Branch 116,Singapore,,US,CENTRAL,PHYSICAL,Amit Sharma,2022-01-07
+BR-117,NovaPay Singapore Branch 117,Paris,,DE,SOUTH,PHYSICAL,Priya Mueller,2022-01-21
+BR-118,NovaPay Tokyo Branch 118,Bristol,,IN,CENTRAL,PHYSICAL,Sofia Rodriguez,2021-03-24
+BR-119,NovaPay Lyon Branch 119,Nagoya,,GB,WEST,PARTNER,Joseph Miller,2018-06-18
+BR-120,NovaPay Yokohama Branch 120,Ahmedabad,,US,SOUTH,PHYSICAL,Richard Jones,2017-10-06
+BR-121,NovaPay Singapore Branch 121,Melbourne,,CA,CENTRAL,PHYSICAL,Susan Martinez,2018-12-02
+BR-122,NovaPay Amsterdam Branch 122,Stockholm,,IN,EAST,VIRTUAL,Omar Mueller,2021-05-26
+BR-123,NovaPay Singapore Branch 123,Yokohama,,ZA,WEST,PHYSICAL,Jennifer Kim,2015-09-19
+BR-124,NovaPay Munich Branch 124,The Hague,,IN,NORTH,PHYSICAL,Charles Rodriguez,2022-03-12
+BR-125,NovaPay Frankfurt Branch 125,Gothenburg,,SG,EAST,PHYSICAL,James Lee,2015-02-21
+BR-126,NovaPay Gothenburg Branch 126,Salvador,,JP,WEST,PARTNER,Deepa Chen,2021-01-31
+BR-127,NovaPay Ahmedabad Branch 127,Stockholm,,IN,NORTH,VIRTUAL,Thomas Lee,2019-08-29
+BR-128,NovaPay Chennai Branch 128,Zurich,,US,EAST,PARTNER,Ahmed Sharma,2021-04-23
+BR-129,NovaPay Stockholm Branch 129,Malmo,,CA,NORTH,PHYSICAL,Luis Martinez,2017-07-09
+BR-130,NovaPay Stockholm Branch 130,Montreal,,US,NORTH,PHYSICAL,Sarah Anderson,2020-08-01
+BR-131,NovaPay Amsterdam Branch 131,Miami,,IN,SOUTH,PHYSICAL,Karen Miller,2021-09-03
+BR-132,NovaPay Rotterdam Branch 132,Stockholm,,US,SOUTH,VIRTUAL,Aisha Mueller,2021-05-24
+BR-133,NovaPay Chennai Branch 133,Perth,,US,WEST,PARTNER,William Anderson,2018-08-07
+BR-134,NovaPay Toronto Branch 134,Toronto,,DE,NORTH,VIRTUAL,Karen Suzuki,2022-05-04
+BR-135,NovaPay Amsterdam Branch 135,Brisbane,,IN,EAST,PHYSICAL,Sarah Kumar,2019-07-21
+BR-136,NovaPay The Hague Branch 136,Salvador,,FR,CENTRAL,PHYSICAL,Aisha Petrov,2021-04-03
+BR-137,NovaPay Sydney Branch 137,Basel,,CA,NORTH,PHYSICAL,Thomas Mueller,2024-10-18
+BR-138,NovaPay Ottawa Branch 138,Bangalore,,US,SOUTH,VIRTUAL,Sarah Jones,2021-05-05
+BR-139,NovaPay Brasilia Branch 139,Ahmedabad,,SG,NORTH,PHYSICAL,Wei Khan,2024-03-01
+BR-140,NovaPay Malmo Branch 140,Rio de Janeiro,,SE,EAST,PHYSICAL,,2015-07-08
+BR-141,NovaPay Dubai Branch 141,Hamburg,,US,WEST,VIRTUAL,,2019-09-08
+BR-142,NovaPay Cape Town Branch 142,Gothenburg,,US,NORTH,VIRTUAL,Richard Rodriguez,2016-06-15
+BR-143,NovaPay London Branch 143,Basel,,SE,SOUTH,PHYSICAL,David Dubois,2019-02-08
+BR-144,NovaPay Chicago Branch 144,Toronto,,NL,EAST,VIRTUAL,Ahmed Schmidt,2024-07-18
+BR-145,NovaPay Brasilia Branch 145,Toronto,,US,CENTRAL,PHYSICAL,Anna Brown,2018-06-24
+BR-146,NovaPay Yokohama Branch 146,Gothenburg,,SG,EAST,PHYSICAL,Raj Miller,2024-01-23
+BR-147,NovaPay Frankfurt Branch 147,London,,GB,WEST,PHYSICAL,Patricia Anderson,2015-11-23
+BR-148,NovaPay Glasgow Branch 148,Abu Dhabi,,JP,EAST,PHYSICAL,Barbara Rodriguez,2018-11-27
+BR-149,NovaPay Johannesburg Branch 149,Rotterdam,,GB,SOUTH,PHYSICAL,Amit Johnson,2023-01-20
+BR-150,NovaPay Perth Branch 150,Austin,,CA,CENTRAL,PHYSICAL,Fatima Petrov,2019-06-26
+BR-151,NovaPay Amsterdam Branch 151,Durban,,IN,SOUTH,PHYSICAL,Omar Miller,2021-09-30
+BR-152,NovaPay Osaka Branch 152,Marseille,,US,CENTRAL,PHYSICAL,,2020-08-26
+BR-153,NovaPay Glasgow Branch 153,Chennai,,SE,EAST,PHYSICAL,David Johnson,2018-08-25
+BR-154,NovaPay Singapore Branch 154,Bristol,,IN,EAST,VIRTUAL,Richard Wang,2017-10-22
+BR-155,NovaPay Brisbane Branch 155,Phoenix,,GB,WEST,PARTNER,Ivan Jones,2017-12-21
+BR-156,NovaPay Houston Branch 156,Ottawa,,US,EAST,VIRTUAL,Linda Anderson,2015-11-14
+BR-157,NovaPay Sydney Branch 157,Basel,,ZA,EAST,PHYSICAL,Yuki Schmidt,2022-06-02
+BR-158,NovaPay Cologne Branch 158,Sydney,,SE,NORTH,PARTNER,,2021-11-06
+BR-159,NovaPay Salvador Branch 159,Denver,,NL,WEST,PARTNER,Michael Kim,2018-09-11
+BR-160,NovaPay Sharjah Branch 160,Perth,,GB,SOUTH,PHYSICAL,,2020-05-27
+BR-161,NovaPay Marseille Branch 161,Amsterdam,,US,WEST,PHYSICAL,Jessica Schmidt,2024-04-30
+BR-162,NovaPay San Francisco Branch 162,Abu Dhabi,,BR,SOUTH,VIRTUAL,Anna Schmidt,2022-06-17
+BR-163,NovaPay Salvador Branch 163,Sao Paulo,,US,WEST,PHYSICAL,John Smith,2019-08-16
+BR-164,NovaPay Amsterdam Branch 164,Singapore,,US,NORTH,PHYSICAL,Barbara Lee,2020-05-12
+BR-165,NovaPay Dubai Branch 165,Singapore,,DE,WEST,PHYSICAL,Sofia Sharma,2018-09-23
+BR-166,NovaPay Berlin Branch 166,Geneva,,GB,SOUTH,PHYSICAL,Fatima Mueller,2019-09-13
+BR-167,NovaPay Rotterdam Branch 167,Stockholm,,US,WEST,PHYSICAL,Yuki Santos,2018-04-25
+BR-168,NovaPay Sharjah Branch 168,Amsterdam,,US,WEST,PHYSICAL,Yuki Lee,2024-10-22
+BR-169,NovaPay Basel Branch 169,Mumbai,,US,EAST,PHYSICAL,Sakura Johnson,2024-05-16
+BR-170,NovaPay Brisbane Branch 170,Malmo,,IN,EAST,PHYSICAL,Raj Petrov,2017-09-04
+BR-171,NovaPay Dubai Branch 171,Marseille,,CH,WEST,PHYSICAL,Barbara Wang,2019-09-16
+BR-172,NovaPay Phoenix Branch 172,Montreal,,GB,NORTH,PHYSICAL,David Thompson,2021-09-19
+BR-173,NovaPay Munich Branch 173,Tokyo,,GB,NORTH,VIRTUAL,Omar Santos,2016-12-28
+BR-174,NovaPay Durban Branch 174,Singapore,,US,EAST,PHYSICAL,Joseph Rodriguez,2019-01-06
+BR-175,NovaPay Brisbane Branch 175,Lyon,,US,WEST,PHYSICAL,Yuki Johnson,2024-12-17
+BR-176,NovaPay Singapore Branch 176,Sharjah,,SG,WEST,VIRTUAL,Anna Nguyen,2019-04-06
+BR-177,NovaPay Pune Branch 177,Vancouver,,GB,CENTRAL,PHYSICAL,Richard Williams,2021-05-03
+BR-178,NovaPay Pune Branch 178,Johannesburg,,DE,WEST,VIRTUAL,,2016-04-22
+BR-179,NovaPay Berlin Branch 179,Austin,,US,NORTH,PARTNER,David Rodriguez,2024-01-26
+BR-180,NovaPay Singapore Branch 180,Singapore,,US,WEST,PHYSICAL,,2023-09-18
+BR-181,NovaPay Johannesburg Branch 181,Bangalore,,IN,NORTH,PHYSICAL,Jessica Tanaka,2017-02-09
+BR-182,NovaPay Gothenburg Branch 182,Malmo,,US,CENTRAL,PHYSICAL,Hans Nguyen,2017-09-06
+BR-183,NovaPay Basel Branch 183,Toulouse,,US,CENTRAL,PHYSICAL,Mary Mueller,2018-06-10
+BR-184,NovaPay Cape Town Branch 184,Rotterdam,,ZA,NORTH,PHYSICAL,Susan Singh,2016-06-22
+BR-185,NovaPay Durban Branch 185,Mumbai,,US,WEST,PHYSICAL,,2015-12-20
+BR-186,NovaPay Pune Branch 186,New York,,GB,SOUTH,VIRTUAL,Richard Khan,2016-12-23
+BR-187,NovaPay Vancouver Branch 187,Cologne,,GB,WEST,VIRTUAL,Priya Petrov,2020-05-15
+BR-188,NovaPay Los Angeles Branch 188,Brisbane,,IN,WEST,PHYSICAL,Priya Santos,2024-04-29
+BR-189,NovaPay Rotterdam Branch 189,Brisbane,,IN,NORTH,PARTNER,Raj Santos,2023-06-12
+BR-190,NovaPay The Hague Branch 190,Singapore,,IN,NORTH,PARTNER,Yuki Davis,2022-08-07
+BR-191,NovaPay Durban Branch 191,Edinburgh,,CA,NORTH,PHYSICAL,Priya Williams,2017-03-20
+BR-192,NovaPay Toronto Branch 192,Sydney,,GB,CENTRAL,PHYSICAL,David Khan,2015-01-10
+BR-193,NovaPay Sydney Branch 193,Salvador,,IN,SOUTH,PHYSICAL,Pierre Singh,2015-01-08
+BR-194,NovaPay Dubai Branch 194,Sharjah,,FR,EAST,PHYSICAL,Aisha Jones,2023-04-04
+BR-195,NovaPay Phoenix Branch 195,Brisbane,,GB,WEST,VIRTUAL,John Smith,2023-04-26
+BR-196,NovaPay Pune Branch 196,Rotterdam,,US,EAST,PHYSICAL,Ahmed Brown,2018-03-07
+BR-197,NovaPay Basel Branch 197,Edinburgh,,DE,SOUTH,PHYSICAL,Olga Patel,2020-06-26
+BR-198,NovaPay Munich Branch 198,Tokyo,,GB,CENTRAL,VIRTUAL,,2023-05-31
+BR-199,NovaPay Sydney Branch 199,Abu Dhabi,,US,CENTRAL,PHYSICAL,Priya Ali,2021-09-24
+BR-200,NovaPay Vancouver Branch 200,Seattle,,US,SOUTH,PHYSICAL,Omar Johnson,2018-09-28
+BR-201,NovaPay Bangalore Branch 201,Tokyo,,GB,EAST,PHYSICAL,Jessica Rodriguez,2018-02-05
+BR-202,NovaPay Toulouse Branch 202,Sao Paulo,,GB,WEST,PHYSICAL,Priya Patel,2016-11-03
+BR-203,NovaPay Basel Branch 203,Nice,,GB,EAST,PHYSICAL,Marie Smith,2020-03-22
+BR-204,NovaPay Amsterdam Branch 204,Glasgow,,AU,NORTH,PHYSICAL,Pierre Martinez,2020-07-06
+BR-205,NovaPay Basel Branch 205,Calgary,,IN,WEST,PHYSICAL,,2021-06-04
+BR-206,NovaPay Nagoya Branch 206,Toulouse,,FR,CENTRAL,PARTNER,Olga Martinez,2015-01-01
+BR-207,NovaPay Osaka Branch 207,Basel,,GB,SOUTH,PARTNER,Sofia Brown,2024-06-19
+BR-208,NovaPay Rotterdam Branch 208,Johannesburg,,JP,CENTRAL,PHYSICAL,Sarah Thompson,2018-03-09
+BR-209,NovaPay Geneva Branch 209,Edinburgh,,JP,NORTH,PHYSICAL,James Brown,2018-10-27
+BR-210,NovaPay Glasgow Branch 210,Singapore,,US,NORTH,PHYSICAL,Olga Singh,2016-03-31
+BR-211,NovaPay Hamburg Branch 211,Liverpool,,US,NORTH,PHYSICAL,Priya Smith,2017-04-01
+BR-212,NovaPay Hamburg Branch 212,Tokyo,,US,WEST,PHYSICAL,Ahmed Dubois,2024-06-09
+BR-213,NovaPay Amsterdam Branch 213,Ahmedabad,,US,CENTRAL,PHYSICAL,Patricia Kumar,2022-05-06
+BR-214,NovaPay Ottawa Branch 214,Basel,,GB,NORTH,VIRTUAL,Sarah Thompson,2019-03-12
+BR-215,NovaPay Brasilia Branch 215,Sao Paulo,,IN,CENTRAL,PHYSICAL,Jennifer Martinez,2024-12-14
+BR-216,NovaPay Brasilia Branch 216,Glasgow,,GB,SOUTH,VIRTUAL,Ahmed Wang,2019-09-15
+BR-217,NovaPay Cape Town Branch 217,Stockholm,,CA,WEST,PHYSICAL,Robert Kumar,2016-11-05
+BR-218,NovaPay Tokyo Branch 218,Manchester,,US,CENTRAL,PHYSICAL,Thomas Rodriguez,2015-02-17
+BR-219,NovaPay Osaka Branch 219,Sao Paulo,,IN,NORTH,PHYSICAL,Joseph Ali,2020-03-23
+BR-220,NovaPay Lyon Branch 220,Chicago,,US,SOUTH,PHYSICAL,Robert Kumar,2015-10-23
+BR-221,NovaPay Cologne Branch 221,Berlin,,BR,EAST,PHYSICAL,Barbara Patel,2024-07-29
+BR-222,NovaPay Singapore Branch 222,Stockholm,,DE,CENTRAL,VIRTUAL,Mary Santos,2017-04-05
+BR-223,NovaPay Bangalore Branch 223,Zurich,,JP,CENTRAL,PHYSICAL,Anna Johnson,2017-10-15
+BR-224,NovaPay Nagoya Branch 224,Singapore,,US,CENTRAL,VIRTUAL,Yuki Khan,2016-06-09
+BR-225,NovaPay Calgary Branch 225,Zurich,,IN,CENTRAL,PHYSICAL,Thomas Chen,2024-08-20
+BR-226,NovaPay Bangalore Branch 226,Calgary,,GB,CENTRAL,PHYSICAL,Marie Miller,2024-08-28
+BR-227,NovaPay Frankfurt Branch 227,Singapore,,US,NORTH,PARTNER,Sakura Wang,2022-09-07
+BR-228,NovaPay Chennai Branch 228,The Hague,,GB,WEST,VIRTUAL,Marie Miller,2015-06-27
+BR-229,NovaPay Sydney Branch 229,Melbourne,,IN,SOUTH,PHYSICAL,David Nguyen,2018-04-08
+BR-230,NovaPay Amsterdam Branch 230,Dubai,,US,EAST,PHYSICAL,,2018-03-29
+BR-231,NovaPay Singapore Branch 231,San Francisco,,AU,CENTRAL,VIRTUAL,,2023-12-30
+BR-232,NovaPay The Hague Branch 232,Yokohama,,US,EAST,VIRTUAL,Susan Kumar,2019-12-27
+BR-233,NovaPay Ottawa Branch 233,Edinburgh,,US,WEST,PHYSICAL,William Dubois,2024-10-03
+BR-234,NovaPay Singapore Branch 234,The Hague,,US,SOUTH,VIRTUAL,Marie Schmidt,2023-09-21
+BR-235,NovaPay Malmo Branch 235,Osaka,,GB,EAST,PHYSICAL,Amit Miller,2022-01-18
+BR-236,NovaPay The Hague Branch 236,Singapore,,IN,SOUTH,PARTNER,Sakura Lee,2022-11-11
+BR-237,NovaPay Amsterdam Branch 237,Cologne,,SG,WEST,VIRTUAL,Jessica Rodriguez,2017-11-27
+BR-238,NovaPay Nagoya Branch 238,Rio de Janeiro,,DE,WEST,PHYSICAL,Elizabeth Thompson,2021-12-08
+BR-239,NovaPay Singapore Branch 239,Durban,,GB,CENTRAL,PHYSICAL,Hans Davis,2024-11-18
+BR-240,NovaPay Malmo Branch 240,Sydney,,GB,EAST,PHYSICAL,Joseph Davis,2021-04-07
+BR-241,NovaPay Mumbai Branch 241,Brasilia,,US,CENTRAL,VIRTUAL,Charles Sharma,2022-07-17
+BR-242,NovaPay Zurich Branch 242,Montreal,,AU,WEST,VIRTUAL,Patricia Patel,2016-05-04
+BR-243,NovaPay Johannesburg Branch 243,Los Angeles,,US,CENTRAL,PARTNER,Barbara Schmidt,2022-11-29
+BR-244,NovaPay Rotterdam Branch 244,Dubai,,IN,WEST,VIRTUAL,Patricia Dubois,2022-10-05
+BR-245,NovaPay Miami Branch 245,Perth,,US,SOUTH,PARTNER,Jennifer Santos,2015-07-17
+BR-246,NovaPay Zurich Branch 246,Abu Dhabi,,US,WEST,PARTNER,Omar Martinez,2017-03-12
+BR-247,NovaPay Malmo Branch 247,Singapore,,GB,CENTRAL,PHYSICAL,Michael Miller,2018-02-07
+BR-248,NovaPay Kolkata Branch 248,Rotterdam,,SG,NORTH,PARTNER,Omar Rodriguez,2024-02-15
+BR-249,NovaPay Frankfurt Branch 249,Singapore,,US,SOUTH,PHYSICAL,Sakura Khan,2016-01-03
+BR-250,NovaPay Brisbane Branch 250,Ottawa,,FR,SOUTH,PARTNER,Luis Garcia,2019-03-15
+BR-251,NovaPay Phoenix Branch 251,Geneva,,CH,EAST,PHYSICAL,Ivan Tanaka,2022-08-04
+BR-252,NovaPay Johannesburg Branch 252,Singapore,,US,EAST,PHYSICAL,Ivan Kim,2023-09-13
+BR-253,NovaPay Zurich Branch 253,Durban,,GB,CENTRAL,VIRTUAL,Barbara Schmidt,2019-10-06
+BR-254,NovaPay Montreal Branch 254,Chennai,,US,EAST,PARTNER,,2016-09-10
+BR-255,NovaPay Paris Branch 255,Johannesburg,,JP,CENTRAL,PHYSICAL,William Miller,2022-09-24
+BR-256,NovaPay Berlin Branch 256,Rotterdam,,NL,EAST,VIRTUAL,Thomas Chen,2021-10-14
+BR-257,NovaPay Paris Branch 257,Paris,,US,NORTH,PHYSICAL,Charles Patel,2021-09-14
+BR-258,NovaPay Delhi Branch 258,Sao Paulo,,US,SOUTH,VIRTUAL,Omar Singh,2016-04-03
+BR-259,NovaPay Bangalore Branch 259,Amsterdam,,US,SOUTH,PHYSICAL,Wei Jones,2017-07-07
+BR-260,NovaPay Chennai Branch 260,Edinburgh,,IN,CENTRAL,PHYSICAL,Jessica Ali,2024-06-06
+BR-261,NovaPay Johannesburg Branch 261,Dubai,,SE,CENTRAL,PHYSICAL,Olga Smith,2015-03-28
+BR-262,NovaPay Miami Branch 262,Johannesburg,,US,CENTRAL,PHYSICAL,Patricia Kumar,2021-03-25
+BR-263,NovaPay The Hague Branch 263,Nagoya,,IN,CENTRAL,PHYSICAL,,2015-01-14
+BR-264,NovaPay Toulouse Branch 264,Osaka,,IN,WEST,PHYSICAL,Omar Thompson,2017-12-23
+BR-265,NovaPay Lyon Branch 265,Toronto,,US,NORTH,PHYSICAL,Michael Kumar,2024-08-10
+BR-266,NovaPay Delhi Branch 266,Rotterdam,,US,NORTH,VIRTUAL,Joseph Williams,2020-04-29
+BR-267,NovaPay Calgary Branch 267,Hyderabad,,US,NORTH,PHYSICAL,John Schmidt,2024-07-16
+BR-268,NovaPay Nice Branch 268,Birmingham,,US,SOUTH,VIRTUAL,,2021-07-12
+BR-269,NovaPay Hyderabad Branch 269,London,,SG,EAST,PARTNER,,2018-02-18
+BR-270,NovaPay Rotterdam Branch 270,Cape Town,,IN,WEST,PARTNER,David Patel,2022-04-29
+BR-271,NovaPay Geneva Branch 271,Manchester,,GB,CENTRAL,PHYSICAL,Wei Thompson,2017-12-01
+BR-272,NovaPay Nagoya Branch 272,Cologne,,GB,NORTH,PHYSICAL,Richard Patel,2017-04-11
+BR-273,NovaPay Johannesburg Branch 273,Abu Dhabi,,US,CENTRAL,PHYSICAL,,2019-03-11
+BR-274,NovaPay Stockholm Branch 274,Sydney,,US,WEST,PHYSICAL,Jessica Silva,2015-09-06
+BR-275,NovaPay Geneva Branch 275,Osaka,,IN,CENTRAL,VIRTUAL,Jessica Singh,2015-02-22
+BR-276,NovaPay Berlin Branch 276,Osaka,,DE,CENTRAL,PHYSICAL,Yuki Kim,2020-11-11
+BR-277,NovaPay Ottawa Branch 277,Salvador,,US,NORTH,PHYSICAL,,2017-06-01
+BR-278,NovaPay Toronto Branch 278,Lyon,,IN,WEST,PHYSICAL,Aisha Petrov,2015-09-23
+BR-279,NovaPay Dubai Branch 279,Basel,,US,SOUTH,VIRTUAL,Barbara Davis,2015-06-12
+BR-280,NovaPay Manchester Branch 280,Ottawa,,US,NORTH,PARTNER,Karen Khan,2018-10-20
+BR-281,NovaPay Salvador Branch 281,Pune,,CA,CENTRAL,PHYSICAL,Linda Garcia,2016-08-19
+BR-282,NovaPay Frankfurt Branch 282,Liverpool,,US,NORTH,PHYSICAL,,2020-01-20
+BR-283,NovaPay Johannesburg Branch 283,Paris,,US,SOUTH,PHYSICAL,Hans Rodriguez,2024-04-29
+BR-284,NovaPay Sao Paulo Branch 284,Calgary,,IN,NORTH,PHYSICAL,Jessica Dubois,2023-08-30
+BR-285,NovaPay Austin Branch 285,Singapore,,US,WEST,PHYSICAL,Li Davis,2024-06-27
+BR-286,NovaPay Malmo Branch 286,Zurich,,IN,CENTRAL,PHYSICAL,Priya Sharma,2016-02-15
+BR-287,NovaPay Gothenburg Branch 287,Nice,,US,EAST,PARTNER,Yuki Santos,2023-01-21
+BR-288,NovaPay Yokohama Branch 288,Cape Town,,US,NORTH,PARTNER,Mary Jones,2021-05-20
+BR-289,NovaPay Dubai Branch 289,Marseille,,GB,WEST,VIRTUAL,David Rodriguez,2020-04-17
+BR-290,NovaPay Melbourne Branch 290,Vancouver,,US,WEST,PARTNER,Charles Singh,2020-09-09
+BR-291,NovaPay New York Branch 291,Nagoya,,US,CENTRAL,VIRTUAL,Robert Jones,2015-03-22
+BR-292,NovaPay Basel Branch 292,Leeds,,IN,CENTRAL,PHYSICAL,John Garcia,2023-07-02
+BR-293,NovaPay Geneva Branch 293,Chennai,,GB,CENTRAL,PHYSICAL,Sofia Tanaka,2023-01-23
+BR-294,NovaPay Calgary Branch 294,Bristol,,US,CENTRAL,VIRTUAL,Karen Suzuki,2015-12-24
+BR-295,NovaPay Pune Branch 295,Sydney,,SG,WEST,PARTNER,Sofia Lee,2017-03-15
+BR-296,NovaPay Liverpool Branch 296,Johannesburg,,US,CENTRAL,PHYSICAL,Linda Miller,2016-06-20
+BR-297,NovaPay Cape Town Branch 297,Yokohama,,GB,SOUTH,PARTNER,Li Johnson,2020-04-05
+BR-298,NovaPay Hamburg Branch 298,Abu Dhabi,,US,CENTRAL,PHYSICAL,Sarah Petrov,2015-05-06
+BR-299,NovaPay Cape Town Branch 299,Hamburg,,US,NORTH,PHYSICAL,David Martin,2019-03-30
+BR-300,NovaPay Basel Branch 300,Singapore,,BR,NORTH,PHYSICAL,Ahmed Khan,2016-02-11
+BR-301,NovaPay Brasilia Branch 301,Perth,,FR,WEST,PHYSICAL,William Lee,2024-11-24
+BR-302,NovaPay Chennai Branch 302,Osaka,,US,WEST,PHYSICAL,Sakura Davis,2018-03-20
+BR-303,NovaPay Kolkata Branch 303,Los Angeles,,US,EAST,PHYSICAL,Omar Rodriguez,2022-03-30
+BR-304,NovaPay Rotterdam Branch 304,Dubai,,US,EAST,PHYSICAL,Anna Wang,2020-06-04
+BR-305,NovaPay Singapore Branch 305,Nice,,GB,CENTRAL,PHYSICAL,Anna Nguyen,2021-05-02
+BR-306,NovaPay Nagoya Branch 306,Perth,,IN,NORTH,PARTNER,Omar Chen,2018-03-06
+BR-307,NovaPay Berlin Branch 307,Cape Town,,GB,WEST,PHYSICAL,Elizabeth Brown,2015-07-19
+BR-308,NovaPay Abu Dhabi Branch 308,Johannesburg,,IN,CENTRAL,PHYSICAL,Yuki Sharma,2023-09-23
+BR-309,NovaPay Zurich Branch 309,Vancouver,,IN,WEST,PHYSICAL,James Rodriguez,2017-08-03
+BR-310,NovaPay Seattle Branch 310,Malmo,,SE,WEST,PHYSICAL,,2022-04-17
+BR-311,NovaPay Kolkata Branch 311,Sao Paulo,,US,NORTH,VIRTUAL,Omar Smith,2020-11-04
+BR-312,NovaPay Melbourne Branch 312,Montreal,,IN,EAST,PHYSICAL,Linda Silva,2017-10-10
+BR-313,NovaPay Munich Branch 313,Seattle,,US,SOUTH,PARTNER,Barbara Singh,2019-11-09
+BR-314,NovaPay Durban Branch 314,Montreal,,IN,CENTRAL,PHYSICAL,John Kumar,2020-11-28
+BR-315,NovaPay Rio de Janeiro Branch 315,Basel,,IN,WEST,VIRTUAL,Sarah Singh,2023-10-03
+BR-316,NovaPay Chennai Branch 316,Chennai,,US,CENTRAL,VIRTUAL,Mary Martin,2015-05-29
+BR-317,NovaPay Singapore Branch 317,Singapore,,US,CENTRAL,VIRTUAL,Patricia Chen,2020-11-28
+BR-318,NovaPay Rio de Janeiro Branch 318,Rio de Janeiro,,GB,EAST,PHYSICAL,Raj Nguyen,2024-06-26
+BR-319,NovaPay Montreal Branch 319,Manchester,,GB,SOUTH,PHYSICAL,James Brown,2016-02-17
+BR-320,NovaPay Tokyo Branch 320,Gothenburg,,US,NORTH,VIRTUAL,,2015-12-15
+BR-321,NovaPay Sydney Branch 321,Sao Paulo,,US,WEST,PHYSICAL,Michael Mueller,2020-10-01
+BR-322,NovaPay The Hague Branch 322,Calgary,,US,WEST,PHYSICAL,Ahmed Petrov,2020-01-26
+BR-323,NovaPay Vancouver Branch 323,Perth,,GB,CENTRAL,PHYSICAL,Ivan Schmidt,2020-09-07
+BR-324,NovaPay Nice Branch 324,Zurich,,US,CENTRAL,PARTNER,Anna Santos,2016-10-12
+BR-325,NovaPay Nagoya Branch 325,Johannesburg,,IN,SOUTH,PHYSICAL,Pierre Johnson,2018-07-02
+BR-326,NovaPay Chennai Branch 326,Austin,,US,EAST,VIRTUAL,Marie Patel,2019-02-07
+BR-327,NovaPay Abu Dhabi Branch 327,Cologne,,IN,WEST,PHYSICAL,,2019-09-25
+BR-328,NovaPay Amsterdam Branch 328,Paris,,IN,NORTH,PARTNER,Richard Patel,2021-11-22
+BR-329,NovaPay Tokyo Branch 329,Gothenburg,,GB,NORTH,VIRTUAL,Omar Petrov,2024-08-07
+BR-330,NovaPay Durban Branch 330,Nagoya,,US,NORTH,PHYSICAL,Fatima Schmidt,2024-11-07
+BR-331,NovaPay Bangalore Branch 331,Montreal,,ZA,SOUTH,PHYSICAL,Charles Kumar,2024-08-17
+BR-332,NovaPay Denver Branch 332,Toronto,,DE,SOUTH,PHYSICAL,Joseph Patel,2018-03-27
+BR-333,NovaPay Singapore Branch 333,Lyon,,CA,NORTH,PHYSICAL,William Miller,2019-12-23
+BR-334,NovaPay Amsterdam Branch 334,Johannesburg,,US,EAST,VIRTUAL,,2023-09-22
+BR-335,NovaPay Sao Paulo Branch 335,Berlin,,US,NORTH,PHYSICAL,Anna Anderson,2022-09-12
+BR-336,NovaPay Durban Branch 336,Singapore,,US,SOUTH,PHYSICAL,Sofia Patel,2020-09-19
+BR-337,NovaPay Rotterdam Branch 337,Seattle,,GB,CENTRAL,VIRTUAL,Thomas Wang,2024-07-29
+BR-338,NovaPay Nagoya Branch 338,Sharjah,,GB,EAST,PHYSICAL,Fatima Chen,2015-09-14
+BR-339,NovaPay Dubai Branch 339,Singapore,,IN,NORTH,PARTNER,Karen Miller,2019-11-05
+BR-340,NovaPay Yokohama Branch 340,London,,US,WEST,VIRTUAL,Olga Petrov,2020-11-06
+BR-341,NovaPay Toulouse Branch 341,Singapore,,DE,CENTRAL,PHYSICAL,Charles Khan,2018-11-12
+BR-342,NovaPay London Branch 342,Dubai,,SE,NORTH,VIRTUAL,Olga Rodriguez,2019-04-02
+BR-343,NovaPay The Hague Branch 343,Singapore,,IN,WEST,VIRTUAL,Anna Kumar,2018-04-02
+BR-344,NovaPay Singapore Branch 344,Brasilia,,GB,NORTH,PHYSICAL,Sarah Wang,2024-05-04
+BR-345,NovaPay Basel Branch 345,Ottawa,,US,WEST,PHYSICAL,Olga Chen,2023-01-09
+BR-346,NovaPay Berlin Branch 346,Nagoya,,US,WEST,VIRTUAL,Elizabeth Dubois,2023-05-04
+BR-347,NovaPay Bangalore Branch 347,Montreal,,US,WEST,VIRTUAL,Ahmed Wang,2016-09-10
+BR-348,NovaPay Frankfurt Branch 348,Abu Dhabi,,IN,NORTH,PARTNER,Marie Suzuki,2016-05-26
+BR-349,NovaPay Berlin Branch 349,New York,,US,SOUTH,VIRTUAL,Robert Smith,2017-02-14
+BR-350,NovaPay Singapore Branch 350,Paris,,US,NORTH,VIRTUAL,Aisha Martinez,2019-01-13
+BR-351,NovaPay Johannesburg Branch 351,Calgary,,US,EAST,PHYSICAL,Li Thompson,2023-12-10
+BR-352,NovaPay Hamburg Branch 352,Sharjah,,US,NORTH,VIRTUAL,Richard Petrov,2022-10-09
+BR-353,NovaPay Calgary Branch 353,Hamburg,,US,NORTH,PHYSICAL,Elizabeth Martin,2018-05-10
+BR-354,NovaPay Berlin Branch 354,Houston,,US,EAST,PHYSICAL,,2023-07-31
+BR-355,NovaPay Gothenburg Branch 355,Brasilia,,US,EAST,VIRTUAL,Robert Singh,2020-04-21
+BR-356,NovaPay Geneva Branch 356,Chicago,,ZA,CENTRAL,PARTNER,Patricia Miller,2020-01-31
+BR-357,NovaPay Gothenburg Branch 357,Abu Dhabi,,IN,EAST,PHYSICAL,Fatima Ali,2023-02-06
+BR-358,NovaPay Nice Branch 358,Delhi,,US,SOUTH,PARTNER,,2016-09-23
+BR-359,NovaPay Brasilia Branch 359,Birmingham,,SG,WEST,VIRTUAL,William Thompson,2019-08-21
+BR-360,NovaPay Sydney Branch 360,Glasgow,,US,WEST,VIRTUAL,,2019-05-08
+BR-361,NovaPay Yokohama Branch 361,Toulouse,,IN,NORTH,PHYSICAL,Elizabeth Williams,2021-08-21
+BR-362,NovaPay Brasilia Branch 362,Basel,,GB,WEST,PHYSICAL,Marie Brown,2020-10-22
+BR-363,NovaPay Gothenburg Branch 363,Bristol,,US,CENTRAL,PHYSICAL,Jessica Tanaka,2015-11-21
+BR-364,NovaPay Leeds Branch 364,Toulouse,,IN,NORTH,PHYSICAL,Thomas Kumar,2019-10-13
+BR-365,NovaPay Osaka Branch 365,Perth,,US,WEST,VIRTUAL,Patricia Johnson,2019-07-20
+BR-366,NovaPay Tokyo Branch 366,Calgary,,US,NORTH,PHYSICAL,Linda Smith,2017-08-27
+BR-367,NovaPay Liverpool Branch 367,Mumbai,,IN,CENTRAL,VIRTUAL,Mary Khan,2016-12-18
+BR-368,NovaPay Gothenburg Branch 368,Salvador,,ZA,EAST,PHYSICAL,Ivan Rodriguez,2019-01-04
+BR-369,NovaPay Sharjah Branch 369,Yokohama,,GB,CENTRAL,PHYSICAL,Susan Martinez,2020-02-29
+BR-370,NovaPay Hamburg Branch 370,Yokohama,,US,CENTRAL,PHYSICAL,Deepa Patel,2015-02-07
+BR-371,NovaPay Dubai Branch 371,Singapore,,US,EAST,PHYSICAL,Deepa Mueller,2020-10-14
+BR-372,NovaPay Amsterdam Branch 372,Nice,,JP,SOUTH,PHYSICAL,Omar Kumar,2015-03-11
+BR-373,NovaPay Sharjah Branch 373,Los Angeles,,GB,EAST,PHYSICAL,Joseph Martin,2023-06-11
+BR-374,NovaPay Singapore Branch 374,Geneva,,AU,SOUTH,VIRTUAL,Fatima Miller,2024-03-14
+BR-375,NovaPay Nagoya Branch 375,Edinburgh,,IN,NORTH,PHYSICAL,Olga Kumar,2020-09-21
+BR-376,NovaPay Sao Paulo Branch 376,Basel,,IN,NORTH,PHYSICAL,Hans Smith,2023-05-10
+BR-377,NovaPay Pune Branch 377,Sharjah,,SE,SOUTH,PHYSICAL,Barbara Williams,2020-08-05
+BR-378,NovaPay Nagoya Branch 378,London,,US,EAST,PHYSICAL,David Schmidt,2016-01-05
+BR-379,NovaPay Calgary Branch 379,Singapore,,CA,EAST,VIRTUAL,Charles Sharma,2024-04-22
+BR-380,NovaPay Hyderabad Branch 380,Tokyo,,IN,EAST,VIRTUAL,Sarah Garcia,2022-11-13
+BR-381,NovaPay London Branch 381,Lyon,,FR,SOUTH,VIRTUAL,Li Petrov,2021-12-15
+BR-382,NovaPay Marseille Branch 382,Malmo,,NL,CENTRAL,VIRTUAL,Omar Suzuki,2021-09-22
+BR-383,NovaPay Brisbane Branch 383,Gothenburg,,US,CENTRAL,PHYSICAL,Ahmed Schmidt,2019-09-19
+BR-384,NovaPay Nice Branch 384,Toronto,,SG,WEST,VIRTUAL,Susan Patel,2022-12-05
+BR-385,NovaPay Miami Branch 385,Ahmedabad,,IN,EAST,PHYSICAL,Linda Petrov,2017-04-15
+BR-386,NovaPay Geneva Branch 386,Amsterdam,,US,WEST,PHYSICAL,Susan Khan,2019-07-28
+BR-387,NovaPay Rio de Janeiro Branch 387,Melbourne,,IN,NORTH,PHYSICAL,,2019-12-14
+BR-388,NovaPay Toronto Branch 388,Salvador,,DE,WEST,PHYSICAL,William Smith,2018-05-03
+BR-389,NovaPay Marseille Branch 389,Durban,,GB,WEST,VIRTUAL,,2020-02-24
+BR-390,NovaPay Miami Branch 390,Calgary,,IN,WEST,VIRTUAL,John Mueller,2024-04-23
+BR-391,NovaPay Glasgow Branch 391,Paris,,AU,WEST,PHYSICAL,Luis Martinez,2021-03-18
+BR-392,NovaPay Leeds Branch 392,Amsterdam,,US,EAST,PARTNER,Elizabeth Williams,2023-08-10
+BR-393,NovaPay Singapore Branch 393,Salvador,,GB,WEST,VIRTUAL,Susan Smith,2018-12-23
+BR-394,NovaPay Rio de Janeiro Branch 394,Melbourne,,GB,NORTH,PHYSICAL,Elizabeth Silva,2021-12-01
+BR-395,NovaPay Gothenburg Branch 395,Geneva,,AU,NORTH,PHYSICAL,Richard Sharma,2024-08-11
+BR-396,NovaPay Malmo Branch 396,Toronto,,US,CENTRAL,VIRTUAL,Pierre Martinez,2016-10-03
+BR-397,NovaPay Cape Town Branch 397,Mumbai,,US,CENTRAL,VIRTUAL,Sofia Williams,2016-06-23
+BR-398,NovaPay Amsterdam Branch 398,Nagoya,,US,NORTH,PHYSICAL,Olga Kim,2023-12-13
+BR-399,NovaPay Toronto Branch 399,Denver,,GB,EAST,PARTNER,William Smith,2016-04-25
+BR-400,NovaPay New York Branch 400,Durban,,US,WEST,VIRTUAL,Ahmed Patel,2020-12-25
